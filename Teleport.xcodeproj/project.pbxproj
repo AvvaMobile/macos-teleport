@@ -1,0 +1,461 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BF00000000000000000001 /* AppMain.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF00000000000000000001 /* AppMain.swift */; };
+		BF00000000000000000002 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF00000000000000000002 /* AppModel.swift */; };
+		BF00000000000000000003 /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF00000000000000000003 /* MenuBarView.swift */; };
+		BF00000000000000000004 /* DisplayInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF00000000000000000004 /* DisplayInfo.swift */; };
+		BF00000000000000000005 /* DisplayManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF00000000000000000005 /* DisplayManager.swift */; };
+		BF00000000000000000006 /* DisplayPair.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF00000000000000000006 /* DisplayPair.swift */; };
+		BF00000000000000000007 /* CursorMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF00000000000000000007 /* CursorMapper.swift */; };
+		BF00000000000000000008 /* MouseTransitionController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF00000000000000000008 /* MouseTransitionController.swift */; };
+		BF00000000000000000009 /* PermissionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF00000000000000000009 /* PermissionManager.swift */; };
+		BF00000000000000000010 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF00000000000000000010 /* AppSettings.swift */; };
+		BF00000000000000000011 /* LoginItemManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF00000000000000000011 /* LoginItemManager.swift */; };
+		BF00000000000000000012 /* Logger.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF00000000000000000012 /* Logger.swift */; };
+		BF00000000000000000013 /* CursorMapperTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF00000000000000000013 /* CursorMapperTests.swift */; };
+		BF00000000000000000014 /* DisplayPairTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF00000000000000000014 /* DisplayPairTests.swift */; };
+		BF00000000000000000015 /* CursorMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF00000000000000000007 /* CursorMapper.swift */; };
+		BF00000000000000000016 /* DisplayInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF00000000000000000004 /* DisplayInfo.swift */; };
+		BF00000000000000000017 /* DisplayPair.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF00000000000000000006 /* DisplayPair.swift */; };
+		BF00000000000000000018 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AF00000000000000000019 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AF00000000000000000001 /* AppMain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppMain.swift; sourceTree = "<group>"; };
+		AF00000000000000000002 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		AF00000000000000000003 /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		AF00000000000000000004 /* DisplayInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayInfo.swift; sourceTree = "<group>"; };
+		AF00000000000000000005 /* DisplayManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayManager.swift; sourceTree = "<group>"; };
+		AF00000000000000000006 /* DisplayPair.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayPair.swift; sourceTree = "<group>"; };
+		AF00000000000000000007 /* CursorMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CursorMapper.swift; sourceTree = "<group>"; };
+		AF00000000000000000008 /* MouseTransitionController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MouseTransitionController.swift; sourceTree = "<group>"; };
+		AF00000000000000000009 /* PermissionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionManager.swift; sourceTree = "<group>"; };
+		AF00000000000000000010 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		AF00000000000000000011 /* LoginItemManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginItemManager.swift; sourceTree = "<group>"; };
+		AF00000000000000000012 /* Logger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Logger.swift; sourceTree = "<group>"; };
+		AF00000000000000000013 /* CursorMapperTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CursorMapperTests.swift; sourceTree = "<group>"; };
+		AF00000000000000000014 /* DisplayPairTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayPairTests.swift; sourceTree = "<group>"; };
+		AF00000000000000000015 /* Teleport.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Teleport.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AF00000000000000000016 /* TeleportTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TeleportTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AF00000000000000000017 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		AF00000000000000000018 /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		AF00000000000000000019 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DC00000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC00000000000000000005 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CE00000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				AF00000000000000000017 /* README.md */,
+				AF00000000000000000018 /* LICENSE */,
+				CE00000000000000000002 /* Teleport */,
+				CE00000000000000000009 /* TeleportTests */,
+				CE00000000000000000010 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CE00000000000000000002 /* Teleport */ = {
+			isa = PBXGroup;
+			children = (
+				AF00000000000000000019 /* Assets.xcassets */,
+				CE00000000000000000003 /* App */,
+				CE00000000000000000004 /* Display */,
+				CE00000000000000000005 /* Mouse */,
+				CE00000000000000000006 /* Permissions */,
+				CE00000000000000000007 /* Settings */,
+				CE00000000000000000008 /* Utilities */,
+			);
+			path = Teleport;
+			sourceTree = "<group>";
+		};
+		CE00000000000000000003 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				AF00000000000000000001 /* AppMain.swift */,
+				AF00000000000000000002 /* AppModel.swift */,
+				AF00000000000000000003 /* MenuBarView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		CE00000000000000000004 /* Display */ = {
+			isa = PBXGroup;
+			children = (
+				AF00000000000000000004 /* DisplayInfo.swift */,
+				AF00000000000000000005 /* DisplayManager.swift */,
+				AF00000000000000000006 /* DisplayPair.swift */,
+			);
+			path = Display;
+			sourceTree = "<group>";
+		};
+		CE00000000000000000005 /* Mouse */ = {
+			isa = PBXGroup;
+			children = (
+				AF00000000000000000007 /* CursorMapper.swift */,
+				AF00000000000000000008 /* MouseTransitionController.swift */,
+			);
+			path = Mouse;
+			sourceTree = "<group>";
+		};
+		CE00000000000000000006 /* Permissions */ = {
+			isa = PBXGroup;
+			children = (
+				AF00000000000000000009 /* PermissionManager.swift */,
+			);
+			path = Permissions;
+			sourceTree = "<group>";
+		};
+		CE00000000000000000007 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				AF00000000000000000010 /* AppSettings.swift */,
+				AF00000000000000000011 /* LoginItemManager.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		CE00000000000000000008 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				AF00000000000000000012 /* Logger.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		CE00000000000000000009 /* TeleportTests */ = {
+			isa = PBXGroup;
+			children = (
+				AF00000000000000000013 /* CursorMapperTests.swift */,
+				AF00000000000000000014 /* DisplayPairTests.swift */,
+			);
+			path = TeleportTests;
+			sourceTree = "<group>";
+		};
+		CE00000000000000000010 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AF00000000000000000015 /* Teleport.app */,
+				AF00000000000000000016 /* TeleportTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DA00000000000000000001 /* Teleport */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EA00000000000000000002 /* Build configuration list for PBXNativeTarget "Teleport" */;
+			buildPhases = (
+				DC00000000000000000001 /* Sources */,
+				DC00000000000000000002 /* Frameworks */,
+				DC00000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Teleport;
+			productName = Teleport;
+			productReference = AF00000000000000000015 /* Teleport.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DA00000000000000000002 /* TeleportTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EA00000000000000000003 /* Build configuration list for PBXNativeTarget "TeleportTests" */;
+			buildPhases = (
+				DC00000000000000000004 /* Sources */,
+				DC00000000000000000005 /* Frameworks */,
+				DC00000000000000000006 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TeleportTests;
+			productName = TeleportTests;
+			productReference = AF00000000000000000016 /* TeleportTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DB00000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					DA00000000000000000001 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+					DA00000000000000000002 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+				};
+			};
+			buildConfigurationList = EA00000000000000000001 /* Build configuration list for PBXProject "Teleport" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CE00000000000000000001;
+			productRefGroup = CE00000000000000000010 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DA00000000000000000001 /* Teleport */,
+				DA00000000000000000002 /* TeleportTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DC00000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF00000000000000000018 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC00000000000000000006 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DC00000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF00000000000000000001 /* AppMain.swift in Sources */,
+				BF00000000000000000002 /* AppModel.swift in Sources */,
+				BF00000000000000000003 /* MenuBarView.swift in Sources */,
+				BF00000000000000000004 /* DisplayInfo.swift in Sources */,
+				BF00000000000000000005 /* DisplayManager.swift in Sources */,
+				BF00000000000000000006 /* DisplayPair.swift in Sources */,
+				BF00000000000000000007 /* CursorMapper.swift in Sources */,
+				BF00000000000000000008 /* MouseTransitionController.swift in Sources */,
+				BF00000000000000000009 /* PermissionManager.swift in Sources */,
+				BF00000000000000000010 /* AppSettings.swift in Sources */,
+				BF00000000000000000011 /* LoginItemManager.swift in Sources */,
+				BF00000000000000000012 /* Logger.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC00000000000000000004 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF00000000000000000013 /* CursorMapperTests.swift in Sources */,
+				BF00000000000000000014 /* DisplayPairTests.swift in Sources */,
+				BF00000000000000000015 /* CursorMapper.swift in Sources */,
+				BF00000000000000000016 /* DisplayInfo.swift in Sources */,
+				BF00000000000000000017 /* DisplayPair.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		EB00000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		EB00000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		EB00000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 Avva Mobile. Free for personal and noncommercial use.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.avvamobile.macos-teleport";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		EB00000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 Avva Mobile. Free for personal and noncommercial use.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.avvamobile.macos-teleport";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		EB00000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.avvamobile.macos-teleport-tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+			};
+			name = Debug;
+		};
+		EB00000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.avvamobile.macos-teleport-tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		EA00000000000000000001 /* Build configuration list for PBXProject "Teleport" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EB00000000000000000001 /* Debug */,
+				EB00000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EA00000000000000000002 /* Build configuration list for PBXNativeTarget "Teleport" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EB00000000000000000003 /* Debug */,
+				EB00000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EA00000000000000000003 /* Build configuration list for PBXNativeTarget "TeleportTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EB00000000000000000005 /* Debug */,
+				EB00000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DB00000000000000000001 /* Project object */;
+}

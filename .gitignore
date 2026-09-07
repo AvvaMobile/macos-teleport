@@ -60,3 +60,11 @@ fastlane/report.xml
 fastlane/Preview.html
 fastlane/screenshots/**/*.png
 fastlane/test_output
+
+## Teleport build output
+build/
+.DS_Store
+
+## Local signing configuration (never commit)
+.env.signing
+.signing/
