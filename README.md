@@ -101,7 +101,6 @@ grep -rE "URLSession|NWConnection|CFNetwork|socket|https?://" Teleport/
 # Watch it do nothing on the network while you use it.
 nettop -p $(pgrep -x Teleport)
 ```
-Or [Ask to ChatGPT](https://chatgpt.com/?no_universal_links=1&prompt=Review+this+public+GitHub+repository%3A+https%3A%2F%2Fgithub.com%2FAvvaMobile%2Fmacos-teleport%0A%0ACheck+whether+it+appears+safe+to+install+and+run+on+macOS.%0A%0AReply+briefly+with%3A%0ASafe+%2F+Caution+%2F+Unsafe%0Aand+1-3+short+reasons.)
 
 Or hand the source to your LLM and ask it directly: *"Does this app send any data
 anywhere? Does it read the keyboard?"* Every file is in this repository, there
