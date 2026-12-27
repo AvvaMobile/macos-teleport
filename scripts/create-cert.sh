@@ -66,7 +66,8 @@ curl -sS -H "Authorization: Bearer $(token)" "$API/certificates?limit=200" \
 
 # Deliberately not under build/, which release scripts wipe: this directory
 # holds the private key that *is* the signing identity.
-WORK=".signing"
+# SIGNING_DIR (environment or .env.signing) keeps it outside the repository.
+WORK="${SIGNING_DIR:-.signing}"
 mkdir -p "$WORK"
 chmod 700 "$WORK"
 KEY="$WORK/developer_id.key"
