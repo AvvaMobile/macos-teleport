@@ -102,7 +102,7 @@ grep -rE "URLSession|NWConnection|CFNetwork|socket|https?://" Teleport/
 nettop -p $(pgrep -x Teleport)
 ```
 
-Or hand the source to an LLM and ask it directly: *"Does this app send any data
+Or hand the source to your LLM and ask it directly: *"Does this app send any data
 anywhere? Does it read the keyboard?"* Every file is in this repository, there
 is no build step that pulls in code you cannot see, and there are no
 dependencies.
